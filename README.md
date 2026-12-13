@@ -21,22 +21,6 @@ The report distinguishes documented APT41 tradecraft from scenario-generated evi
 
 [View incident case study](https://drive.google.com/file/d/1RqfzUJ6DEwY7kEcHVKem2b-tyPiqWgfE/view?usp=sharing)
 
-## Comparative Threat Intelligence
-
-### MITRE ATT&CK | Cobalt Kitty & APT39
-August 2026 - UTS Cyber Threat Intelligence & Incident Response
-
-Comparative analysis of documented adversary techniques using the MITRE ATT&CK framework.
-
-- Threat report analysis
-- Tactic, technique and procedure mapping
-- ATT&CK Navigator visualisation
-- Security ticket analysis
-- Comparative adversary analysis
-- Defensive recommendations
-
-[View comparative analysis](?? TBD)
-
 ## Threat Actor Research
 
 ### Salt Typhoon | Threat Actor Case Study
